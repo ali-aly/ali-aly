@@ -22,7 +22,7 @@ Client code is private. Case studies are on my [portfolio site](https://ali-aly.
 
 ## Content and marketing
 
-A store needs people to see it, so I also make the content. I come up with the campaign ideas, generate images and video with Higgsfield, edit the videos, and write the posts. For Kouzina I created the social media posts and videos alongside the ordering site.
+A store needs people to see it, so I also make the content. I come up with the campaign ideas, write the prompts and generate the images and video with Higgsfield, edit the videos, and write the posts. For Kouzina I created a six-post campaign and a campus teaser video alongside the ordering site. You can see them on my [portfolio site](https://ali-aly.github.io/portfolio/#content).
 
 ## Where this is going
 
@@ -30,7 +30,7 @@ I founded Lia Automations to become the leading tech house in Egypt, and then to
 
 ## Tools
 
-Shopify (Liquid), HTML, CSS, JavaScript, jQuery, PHP, MySQL, n8n, Claude API, WhatsApp Cloud API, Shopify Flow, Cloudflare Workers, Excel, Tableau, Figma, Higgsfield (AI image and video), video editing, content creation
+Shopify (Liquid), HTML, CSS, JavaScript, jQuery, PHP, MySQL, n8n, Claude API, WhatsApp Cloud API, Shopify Flow, Cloudflare Workers, Excel, Tableau, Figma, Higgsfield (AI image and video), AI prompting, video editing, content creation
 
 ## Get in touch
 
