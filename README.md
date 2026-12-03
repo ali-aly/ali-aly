@@ -1,6 +1,6 @@
 # Ali Abdelaziz Aly
 
-Developer and automations engineer in Cairo. Founder of Lia Automations.
+Development and automations engineering in Cairo. Founder of Lia Automations.
 
 ## How I got here
 
@@ -20,13 +20,17 @@ Most clients come to me with a request. I start by looking for the problem behin
 
 Client code is private. Case studies are on my [portfolio site](https://ali-aly.github.io/portfolio/).
 
+## Content and marketing
+
+A store needs people to see it, so I also make the content. I come up with the campaign ideas, generate images and video with Higgsfield, edit the videos, and write the posts. For Kouzina I created the social media posts and videos alongside the ordering site.
+
 ## Where this is going
 
 I founded Lia Automations to become the leading tech house in Egypt, and then to work worldwide. Many Egyptian businesses still don't trust technology with their operations. I want to change that by building things that visibly work.
 
 ## Tools
 
-Shopify (Liquid), HTML, CSS, JavaScript, jQuery, PHP, MySQL, n8n, Claude API, WhatsApp Cloud API, Shopify Flow, Cloudflare Workers, Excel, Tableau, Figma
+Shopify (Liquid), HTML, CSS, JavaScript, jQuery, PHP, MySQL, n8n, Claude API, WhatsApp Cloud API, Shopify Flow, Cloudflare Workers, Excel, Tableau, Figma, Higgsfield (AI image and video), video editing, content creation
 
 ## Get in touch
 
