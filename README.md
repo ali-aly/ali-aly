@@ -18,7 +18,7 @@ Most clients come to me with a request. I start by looking for the problem behin
 | [Golden Braun](https://goldenbraun.com) | Custom Shopify store with zone-based delivery and order automation | Launched November 2026 |
 | Trefl-Egypt | Bilingual Shopify store with 1,000 SKUs | Built, awaiting deployment |
 
-Client code is private. Case studies are in my [portfolio](https://github.com/ali-aly/portfolio).
+Client code is private. Case studies are on my [portfolio site](https://ali-aly.github.io/portfolio/).
 
 ## Where this is going
 
